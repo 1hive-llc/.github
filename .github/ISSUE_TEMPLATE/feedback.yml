@@ -1,0 +1,25 @@
+name: Feedback
+description: Something was confusing, slow or hard to use.
+labels: [feedback]
+body:
+  - type: textarea
+    id: trying
+    attributes:
+      label: What were you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: What got in the way?
+      description: Confusing wording, a missing step, a surprise. Screenshots help.
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who did this?
+      options:
+        - Me
+        - My agent
+        - Both of us
